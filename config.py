@@ -11,7 +11,7 @@ API_HASH = os.environ.get("API_HASH", "ffd1404c4d9d69d3417b45c33e32ea6f")
 
 
 OWNER_ID = int(os.environ.get("OWNER_ID", "8035487404"))
-DB_URL = os.environ.get("DB_URL", "mongodb+srv://sanjusen212121_db_user:FRsocgRNu31Juoyb@cluster0.a8baivh.mongodb.net/")
+DB_URL = os.environ.get("DB_URL", "mongodb+srv://sanjusen212121_db_user:O4MRj93MhSwEkno3@cluster0.hw2xjfv.mongodb.net/")
 DB_NAME = os.environ.get("DB_NAME", "madflixbotz")
 
 
