@@ -6,16 +6,16 @@ from logging.handlers import RotatingFileHandler
 
 
 BOT_TOKEN = os.environ.get("BOT_TOKEN", "")
-API_ID = int(os.environ.get("API_ID", "20342933"))
-API_HASH = os.environ.get("API_HASH", "9233e5deebe6abfc9ba297a9678851be")
+API_ID = int(os.environ.get("API_ID", "33409327"))
+API_HASH = os.environ.get("API_HASH", "ffd1404c4d9d69d3417b45c33e32ea6f")
 
 
 OWNER_ID = int(os.environ.get("OWNER_ID", "8035487404"))
-DB_URL = os.environ.get("DB_URL", "mongodb+srv://sanjusen212121_db_user:TFqsUWiKRLwKT4xm@cluster0.dphhusx.mongodb.net/?appName=Cluster0")
+DB_URL = os.environ.get("DB_URL", "mongodb+srv://sanjusen212121_db_user:FRsocgRNu31Juoyb@cluster0.a8baivh.mongodb.net/")
 DB_NAME = os.environ.get("DB_NAME", "madflixbotz")
 
 
-CHANNEL_ID = int(os.environ.get("CHANNEL_ID", "-1004339068708"))
+CHANNEL_ID = int(os.environ.get("CHANNEL_ID", "-1006025647113"))
 FORCE_SUB_CHANNEL = int(os.environ.get("FORCE_SUB_CHANNEL", "0"))
 
 
